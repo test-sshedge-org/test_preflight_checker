@@ -9,7 +9,7 @@ on:
 jobs:
   preflight:
     name: Run QC Preflight Checks
-    uses: test-sshedge-org/test-qcom-reusable-workflows/.github/workflows/reusable-qcom-preflight-checks-orchestrator.yml@cd6a44f6c991f7cbabbd07b4e18389e19b284d98
+    uses: sshedge71/qcom-reusable-workflows/.github/workflows/reusable-qcom-preflight-checks-orchestrator.yml@18e974399a4fba98efd7d0802113cff07e902f5b
     with:
       enable-semgrep-scan: true
       enable-dependency-review: true
